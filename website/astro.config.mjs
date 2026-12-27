@@ -50,6 +50,9 @@ export default defineConfig({
         baseUrl:
           'https://github.com/github-samples/copilot-workshops/edit/main/docs/',
       },
+      // Dates come from each lesson's last git commit, so shallow clones will
+      // report the same date for every page.
+      lastUpdated: true,
       sidebar: [
         {
           label: 'Home',
