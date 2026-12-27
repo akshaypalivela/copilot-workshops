@@ -63,3 +63,5 @@ See [CODEOWNERS](./.github/CODEOWNERS).
 ## Support
 
 Provided as-is. Open an issue if you have questions.
+
+Contributions and feedback are welcome.
